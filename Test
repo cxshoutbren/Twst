@@ -1,0 +1,193 @@
+resell-site/
+│── index.html
+│── styles.css
+│── script.js
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axen Resells</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>AXEN RESELLS</h1>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#about">About</a>
+    <a href="#authenticity">Authenticity</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>100% Authentic. Curated. Verified.</h2>
+  <p>Streetwear • Vintage • Sneakers</p>
+  <button onclick="scrollToShop()">Shop Now</button>
+</section>
+
+<section id="shop" class="shop">
+  <h2>Featured Items</h2>
+  <div class="grid">
+    <div class="product">
+      <img src="https://via.placeholder.com/300" />
+      <h3>Vintage Nike Hoodie</h3>
+      <p>$65</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300" />
+      <h3>Levi’s 501 (90s)</h3>
+      <p>$85</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/300" />
+      <h3>Jordan 1 Retro</h3>
+      <p>$180</p>
+      <button>Buy Now</button>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>About Axen Resells</h2>
+  <p>
+    Axen Resells is an independent resale brand focused on authentic streetwear,
+    sneakers, and vintage pieces. Every item is sourced legally and verified for authenticity.
+  </p>
+</section>
+
+<section id="authenticity" class="auth">
+  <h2>Authenticity Guarantee</h2>
+  <ul>
+    <li>✔ All items are 100% authentic</li>
+    <li>✔ No replicas or counterfeit products</li>
+    <li>✔ Carefully inspected before shipping</li>
+    <li>✔ Trusted resale standards</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Email" required />
+    <textarea placeholder="Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Axen Resells. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0e0e0e;
+  color: white;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: black;
+}
+
+nav a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(120deg, #111, #1e1e1e);
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: white;
+  color: black;
+  border: none;
+  cursor: pointer;
+}
+
+.shop {
+  padding: 60px 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.product {
+  background: #1a1a1a;
+  padding: 15px;
+  text-align: center;
+}
+
+.product img {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.product button {
+  margin-top: 10px;
+  padding: 8px 15px;
+  border: none;
+  background: white;
+  cursor: pointer;
+}
+
+.about, .auth, .contact {
+  padding: 60px 20px;
+  background: #111;
+}
+
+.contact form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact input, .contact textarea {
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+.contact button {
+  padding: 10px;
+  background: white;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: black;
+  font-size: 14px;
+}
+function scrollToShop() {
+  document.getElementById("shop").scrollIntoView({
+    behavior: "smooth"
+  });
+}
